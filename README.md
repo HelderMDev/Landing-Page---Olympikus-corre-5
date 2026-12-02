@@ -9,6 +9,6 @@ Projeto criado para a disciplina de Desenvolvimento Web com o Professor Carlos S
 |---|---|---|
 | Lucas Gabriel Cordeiro Polycarpo | 01877695 | Prototipação e desenvolvimento do CSS |
 | Helder Moraes Campos dos Santos Silva | 01882407 | Prototipação, estruturação do código, análise e testes de funcionalidades e interatividade |
-| Kevin Vinícius da Silva | 01888313 | Análise e testes de funcionalidades e interatividade |
+| Kevin Vinícius da Silva | 01888313 | Reestruturação do código base, Análise e testes de funcionalidades e interatividade |
 | Luan Alberto da Silva Lima | 01881852 | Prototipação, análise e testes de funcionalidades e interatividade |
 | Marcos Antônio Pereira da Costa | 01885594 | Prototipação, estruturação do código, análise e testes de funcionalidades e interatividade |
