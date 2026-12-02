@@ -1,0 +1,122 @@
+/* ==========================================================================
+   Base: variáveis de design, reset e estilos globais
+   ========================================================================== */
+
+:root {
+  /* Cores */
+  --color-ink: #10171d;
+  --color-ink-soft: #1d2730;
+  --color-white: #ffffff;
+  --color-paper: #fafbf7;
+  --color-cyan: #29d3e2;
+  --color-blue: #4784ab;
+  --color-navy: #0f3f63;
+  --color-text-muted: #56616a;
+  --color-text-light: #b7c3cd;
+  --color-nav: #d3d3d3;
+  --color-line: #cfd6d4;
+  --color-line-dark: #32404a;
+  --color-kicker: #353535;
+  --color-cta-note: #16434b;
+
+  /* Famílias tipográficas */
+  --font-body: "DM Sans", sans-serif;
+  --font-ui: "Inter", sans-serif;
+  --font-display: "Anton", sans-serif;
+  --font-tech: "Michroma", sans-serif;
+  --font-cta: "Anta", sans-serif;
+
+  /* Unidade de escala do layout desktop.
+     O protótipo foi desenhado em 1280px: 1 unidade = 1px nessa largura,
+     e tudo cresce/diminui proporcionalmente com a largura da janela.
+     Em tablet e celular (responsive.css) a unidade volta a ser 1px fixo. */
+  --u: calc(100vw / 1280); /* alternativa para navegadores antigos */
+}
+
+@supports (width: 1cqw) {
+  :root {
+    --u: calc(100cqw / 1280); /* largura do <main>, sem a barra de rolagem */
+  }
+}
+
+/* A página sempre ocupa 100% da largura da janela (sem faixas laterais),
+   em qualquer zoom ou proporção de tela (ultrawide, zoom out, mobile). */
+html {
+  background: var(--color-ink);
+}
+
+main {
+  container-type: inline-size;
+  width: 100%;
+  overflow-x: clip;
+  background: var(--color-white);
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-width: 320px;
+  color: var(--color-ink);
+  background: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-synthesis: none;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cyan);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

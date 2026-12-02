@@ -1,0 +1,81 @@
+/* ==========================================================================
+   Componentes reutilizáveis
+   ========================================================================== */
+
+/* Botão principal */
+.brand-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(14 * var(--u));
+  width: fit-content;
+  min-height: calc(44 * var(--u));
+  padding: 0 calc(18 * var(--u)) 0 calc(24 * var(--u));
+  border-radius: 999px;
+  background: var(--color-cyan);
+  color: var(--color-ink);
+  font-family: var(--font-ui);
+  font-size: calc(16 * var(--u));
+  font-weight: 600;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+}
+
+.brand-button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+.brand-button .arrow {
+  font-size: calc(19 * var(--u));
+}
+
+.brand-button--dark {
+  min-width: calc(290 * var(--u));
+  min-height: calc(62 * var(--u));
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.brand-button--dark .arrow {
+  color: var(--color-cyan);
+}
+
+/* Ícone de seta (máscara SVG: herda a cor do texto via currentColor) */
+.arrow {
+  display: inline-block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='square'%3E%3Cpath d='M2.5 13.5 13.5 2.5M5 2.5h8.5V11'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='square'%3E%3Cpath d='M2.5 13.5 13.5 2.5M5 2.5h8.5V11'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.arrow--down {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='square'%3E%3Cpath d='M8 2v12M3 9l5 5 5-5'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='square'%3E%3Cpath d='M8 2v12M3 9l5 5 5-5'/%3E%3C/svg%3E");
+}
+
+/* Rótulo de seção ("CORRE 5") */
+.section-kicker {
+  color: var(--color-kicker);
+  font-family: var(--font-tech);
+  font-size: calc(25 * var(--u));
+  line-height: 1.2;
+}
+
+/* Animação de entrada (ativada apenas quando o JS está disponível) */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
