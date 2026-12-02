@@ -3,10 +3,7 @@
 
 Projeto criado para a disciplina de Desenvolvimento Web com o Professor Carlos Sabino, que possui o objetivo de apresentar uma landing page sobre um produto de forma responsiva e interativa utilizando as principais linguagens como: HTML, CSS e javascript
 
-## Alunos responsáveis
-
-```
-## Equipe e atribuições
+## Alunos responsáveis e suas atribuições
 
 | Integrante | Matrícula | Responsabilidades |
 |---|---|---|
@@ -15,5 +12,3 @@ Projeto criado para a disciplina de Desenvolvimento Web com o Professor Carlos S
 | Kevin Vinícius da Silva | 01888313 | Análise e testes de funcionalidades e interatividade |
 | Luan Alberto da Silva Lima | 01881852 | Prototipação, análise e testes de funcionalidades e interatividade |
 | Marcos Antônio Pereira da Costa | 01885594 | Prototipação, estruturação do código, análise e testes de funcionalidades e interatividade |
-
-```
